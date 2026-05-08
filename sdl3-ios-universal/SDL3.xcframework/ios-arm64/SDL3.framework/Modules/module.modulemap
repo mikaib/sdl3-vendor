@@ -1,0 +1,5 @@
+framework module SDL3 {
+  umbrella header "SDL3/SDL.h"
+  export *
+  module * { export * }
+}

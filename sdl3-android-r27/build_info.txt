@@ -1,0 +1,7 @@
+SDL3 for Android
+NDK Version: 27.3.13750724
+API Level: 21
+Architectures: armeabi-v7a arm64-v8a x86 x86_64
+Static Library: YES (with c++_static STL)
+Shared Library: YES (with c++_static STL)
+SDL3 Commit: fb794acff7f4aa8b02b7d1c0c6d7ce68025a97a8

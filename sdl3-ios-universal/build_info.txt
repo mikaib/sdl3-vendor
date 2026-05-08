@@ -1,0 +1,6 @@
+SDL3 for iOS (Universal)
+Configuration: Release
+Architectures: arm64 (device), arm64/x86_64 (simulator)
+Format: XCFramework
+Deployment Target: 16.0+
+SDL3 Commit: fb794acff7f4aa8b02b7d1c0c6d7ce68025a97a8
